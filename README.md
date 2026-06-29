@@ -33,19 +33,15 @@ Why **Name**?
 A name carries hope, responsibility, the intention of the one who gave it, and ultimately becomes the proof of a person’s life.
 
 Everything begins with one’s own identity.
-
 Everyone experiences joy and sorrow, success and failure, and carries thoughts that were never spoken.
 
 Whether a person is famous or unknown is irrelevant.
-
 Every experience and every feeling, no matter how small, deserves to be preserved for the future.
 
 One day, someone a hundred years from now—or perhaps an AI—will encounter **you**.
-
 At that moment, what matters is the ability to faithfully convey who you were, your character, and the life you lived.
 
 To achieve this, we need shared principles for understanding and representing people.
-
 Those principles may include the perspectives through which people bring joy to one another, together with the axes of life, values, knowledge, place, and time.
 
 By seeing one another with fairness and respect, people can better understand each other, and individual experiences become shared knowledge that continues into the future.
@@ -60,11 +56,11 @@ The name **AtMEN** is intentionally not limited to a single meaning.
 - Others may find a connection with **“Amen”** and the **Cross**.
 
 Every interpretation is valid.
-
 AtMEN is not a name with one correct meaning.
 
-We believe one thing:
+**It is where each person’s "axis" of thought, heart, and position can intersect with others.**
 
+We believe one thing:
 **Every person already has a meaningful role.**
 
 AtMEN exists so that those roles may one day be discovered, understood, and carried forward by future generations.
